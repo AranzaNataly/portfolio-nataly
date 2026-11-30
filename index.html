@@ -324,7 +324,30 @@ nav a:hover{ color: var(--accent); }
 }
 .selo.concluida{ background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
 .selo.em-breve{ color: var(--text-muted); }
-.ingresso .ver-link{ font-size:0.85rem; text-decoration:none; border-bottom:1px solid var(--accent); }
+.ingresso .ver-link{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-height:44px;
+  padding:10px 16px;
+  font-size:0.9rem;
+  line-height:1.2;
+  text-decoration:none;
+  border:1px solid var(--accent);
+  border-radius:999px;
+  position:relative;
+  z-index:5;
+  touch-action:manipulation;
+  transition:background var(--dur), color var(--dur), transform 0.2s ease;
+}
+.ingresso .ver-link:hover{
+  background:var(--accent);
+  color:var(--accent-ink);
+  transform:translateY(-1px);
+}
+.ingresso .rodape-card{ flex-wrap:wrap; }
+.ingresso::after{ pointer-events:none; }
+.ingresso::before{ pointer-events:none; }
 
 /* cards "Em breve": aparência apagada e sem link clicável */
 .card-entrega.em-breve .ingresso{ opacity:0.55; filter: grayscale(0.4); }

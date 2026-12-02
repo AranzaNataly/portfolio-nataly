@@ -16,13 +16,13 @@ O site foi desenvolvido com **HTML, CSS e JavaScript**, sem frameworks. A págin
 
 ## Entregas apresentadas
 
-1. **Capa do Meu Álbum** — atividade de Projeto de Vida: Autoconhecimento, com uma representação visual de aspectos da minha identidade.
-2. **Dashboard Quem Sou Eu** — painel visual sobre minhas competências e características pessoais.
-3. **Árvore das Profissões** — reflexão sobre as transformações das profissões e a influência da inteligência artificial no futuro do trabalho.
-4. **Mundo SENAI** — experiência que destacou a importância do trabalho em equipe, da colaboração e da comunicação em público.
-5. **Janela de Johari** — atividade de autoconhecimento e reflexão sobre como me percebo e como posso ser percebida pelas outras pessoas.
+1. **[Capa do Meu Álbum](https://github.com/AranzaNataly/capa_do_album)** — atividade de Projeto de Vida: Autoconhecimento, com uma representação visual de aspectos da minha identidade.
+2. **[Dashboard Quem Sou Eu](https://github.com/AranzaNataly/dashboard1)** — painel visual sobre minhas competências e características pessoais.
+3. **[Árvore das Profissões](https://github.com/AranzaNataly/arvore-genealogica)** — reflexão sobre as transformações das profissões e a influência da inteligência artificial no futuro do trabalho.
+4. **[Mundo SENAI](https://github.com/AranzaNataly/mundo-senai)** — experiência que destacou a importância do trabalho em equipe, da colaboração e da comunicação em público.
+5. **[Janela de Johari](https://github.com/AranzaNataly/janela-de-johari)** — atividade de autoconhecimento e reflexão sobre como me percebo e como posso ser percebida pelas outras pessoas.
 
-Cada card contém links para o repositório correspondente quando disponível. Alguns projetos também possuem um link para acessar a versão publicada do site.
+Os títulos de cada entrega direcionam para o respectivo repositório no GitHub. Alguns projetos também possuem um link para acessar a versão publicada do site.
 
 ## Recursos e interações
 
